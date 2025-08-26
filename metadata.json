@@ -1,0 +1,5 @@
+{
+  "name": "FPL Dream Team Builder",
+  "description": "An application to help Fantasy Premier League managers build their best team by analyzing player form, selection trends, and providing AI-powered team suggestions within a budget.",
+  "requestFramePermissions": []
+}
